@@ -115,3 +115,10 @@ Some course references are historical; current availability and compatibility ha
 ## Windows version and course compatibility
 
 The laboratory uses Windows 11 Enterprise Evaluation, which normally provides a 90-day evaluation period. The actual activation and remaining evaluation time have not been verified. The contributor reports that the instructor demonstrates the exercises on Windows 10 in older course recordings. Differences in Windows versions, firewall defaults, network profiles and security features may require adjustments to the laboratory procedure. Any additional steps, their rationale and observed outcomes will be documented as encountered; no compatibility workaround is claimed yet.
+
+
+## Practical 01 — Network configuration troubleshooting (30 November 2026)
+
+The contributor observed that Kali eth0 and Windows 11 both reported IPv4 address 10.0.2.15. Inspection of VirtualBox Adapter 1 settings confirmed both were configured for ordinary NAT, not NAT Network. This corrects the earlier reported shared-network configuration. Ordinary NAT provides separate per-guest network environments, so identical private addresses do not establish shared connectivity. A shared named NAT Network is intended to allow guest-to-guest communication without bridging guests directly onto the household LAN. Both guests are being shut down before reconfiguration. The change and connectivity test are pending; no successful discovery is claimed.
+
+The lecture introduces Netdiscover for basic device inventory and Nmap for more detailed network assessment. Netdiscover was mentioned in the lecture rather than the supplied PDF.
