@@ -1,6 +1,6 @@
 # Network Hacking — Post-Connection Attacks: Information Gathering
 
-**Contributor:** AceOS | **Track:** Red Team | **Status:** VM connectivity verified; device discovery pending
+**Contributor:** AceOS | **Track:** Red Team | **Status:** Section 10 completed; see completed practical reports below
 
 ## Objective
 Prepare a disposable Windows virtual machine as an expressly authorised target for future Nmap/Zenmap network discovery from Kali Linux. No device scanning or attack is claimed here.
@@ -135,3 +135,29 @@ Both guests were moved from separate NAT environments to the same named VirtualB
 The asymmetric result was consistent with inbound firewall filtering. The contributor subsequently reported enabling an echo-request rule and demonstrated successful reverse connectivity. The full rule name was not visible in the evidence summary, so the precise rule attribution remains qualified. Keep the firewall active and restore unnecessary print-spooler permissions if changed. This illustrates that lack of ping replies does not necessarily mean a device is offline.
 
 **Status:** Lab preparation and bidirectional connectivity complete. Netdiscover and Nmap practical execution remains pending. Original photographs remain private; no images are published in this update. Windows 11 Enterprise Evaluation has a stated 90-day evaluation period; remaining activation time is not independently verified.
+
+
+---
+
+## Completed course work — 30 November 2026
+
+**Section 10: Network Hacking — Post-Connection Attacks — Information Gathering** is completed in the authorised VirtualBox lab. The earlier setup notes above form a historical progress log; any references to scanning as “pending” describe the state **before** the completed practicals below.
+
+### Practical reports
+
+1. [Practical 01 — Netdiscover](Practical-01-Netdiscover/README.md): ARP-based host discovery; 2 unique hosts shown in captured results.
+2. [Practical 02 — Nmap / Zenmap](Practical-02-Nmap-Zenmap/README.md): Ping Scan, Quick Scan and Quick Scan Plus; 4 hosts discovered; port states, service identification and OS-fingerprint limitations documented.
+3. [Practical 03 — Independent IIS experiment](Practical-03-IIS-HTTP-Service-Assessment/README.md): introduced a known HTTP service, verified IIS 10.0 through Nmap and cURL, stopped the service and confirmed the open tested port disappeared.
+
+### Summary
+| Phase | Windows 11 target — observations |
+|---|---|
+| Baseline | 100 filtered TCP ports among 100 tested, no detected open TCP port |
+| IIS running | 80/tcp open; 99 other tested ports filtered; Microsoft IIS httpd 10.0; HTTP 200 OK |
+| IIS stopped | 100 filtered TCP ports among 100 tested, no detected open TCP port |
+
+The Windows-family OS guess reported 97% fingerprint similarity but carried an Nmap reliability warning; this is not a 97% probability of correct identification. The user's statement that IIS was restarted for later exercises is not supported by a final screenshot, so the restored state is not independently verified.
+
+**Evidence status:** 17 selected screenshots are preserved in the local Section 10 ZIP and are **not yet uploaded to this public repository**. Reports describe them without presenting them as published files. The current GitHub update contains the completed Markdown documentation.
+
+**Next:** Section 11 — Network Hacking — Post-Connection Attacks — Man-in-the-Middle (MITM) Attacks (not started in this record). Only owned, consented-to lab systems are in scope.
