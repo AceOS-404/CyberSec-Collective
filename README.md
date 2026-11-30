@@ -25,6 +25,7 @@ Red-Team/
   03-Simulated-WiFi/
   08-Wireless-Network-Security/
   09-Post-Connection-Attacks/
+  10-Post-Connection-Information-Gathering/
 Blue-Team/
   README.md
 Purple-Team/
