@@ -91,3 +91,22 @@ Pre-connection wireless exercises may require monitor mode and packet injection;
 Reconnaissance supports asset inventory. Packet sniffing refers to observing traffic; interception and manipulation in transit are confidentiality and integrity risks. Credentials, session tokens and one-time passwords may be exposed by insecure communications, but network membership alone does not grant access to them. TLS with certificate validation and network segmentation help mitigate these risks.
 
 The current exercise is limited to the contributor's virtual lab. Shared NAT Network configuration is reported, not independently verified. No interception, manipulation or discovery result is claimed yet.
+
+
+## Course resource — tools and technologies
+
+Source: Post Connection Attacks course PDF, pages 1, 10–14, 22–25 and 31–36. This is a reference inventory, not a record of completed practicals.
+
+| Tool or technology | Study topic | Status |
+|---|---|---|
+| Nmap / Zenmap | Network mapping and asset discovery | Planned |
+| arpspoof | ARP spoofing concepts | Course reference |
+| Bettercap | Network security assessment and MITM concepts | Course reference |
+| SSLstrip | Historical HTTPS downgrade risks | Course reference |
+| Mana-Toolkit | Rogue access point risks | Course reference; hardware requirements may differ |
+| XArp | ARP anomaly detection | Course reference |
+| Wireshark | Packet analysis and defensive monitoring | Course reference |
+| HTTPS Everywhere | Historical browser encryption extension | Course reference |
+| VPN | Encrypted network tunnelling; no specific product named | Course reference |
+
+Some course references are historical; current availability and compatibility have not been verified. HTTPS Everywhere has been retired; modern browser HTTPS-only features are relevant alternatives. VPNs do not prevent every MITM scenario. Tool usage and outcomes will be recorded only after authorised lab work is evidenced.
