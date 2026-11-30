@@ -1,6 +1,6 @@
 # Network Hacking — Post-Connection Attacks: Information Gathering
 
-**Contributor:** AceOS | **Track:** Red Team | **Status:** Windows guest installed; device discovery pending
+**Contributor:** AceOS | **Track:** Red Team | **Status:** VM connectivity verified; device discovery pending
 
 ## Objective
 Prepare a disposable Windows virtual machine as an expressly authorised target for future Nmap/Zenmap network discovery from Kali Linux. No device scanning or attack is claimed here.
@@ -71,7 +71,7 @@ Snapshots are optional recovery precautions. Setup screenshots are retained as p
 - [x] Windows VM created and installed
 - [ ] Host-only lab network configured
 - [ ] Optional Windows baseline snapshot created
-- [ ] Lab connectivity verified
+- [x] Lab connectivity verified (bidirectional ICMP)
 - [ ] Authorised information-gathering scan completed and documented
 
 ## Evidence policy
@@ -90,7 +90,7 @@ Pre-connection wireless exercises may require monitor mode and packet injection;
 
 Reconnaissance supports asset inventory. Packet sniffing refers to observing traffic; interception and manipulation in transit are confidentiality and integrity risks. Credentials, session tokens and one-time passwords may be exposed by insecure communications, but network membership alone does not grant access to them. TLS with certificate validation and network segmentation help mitigate these risks.
 
-The current exercise is limited to the contributor's virtual lab. Shared NAT Network configuration is reported, not independently verified. No interception, manipulation or discovery result is claimed yet.
+The current exercise is limited to the contributor's virtual lab. Shared NAT Network configuration and bidirectional connectivity are documented in the verification record below. No interception, manipulation or discovery result is claimed yet.
 
 
 ## Course resource — tools and technologies
@@ -119,6 +119,19 @@ The laboratory uses Windows 11 Enterprise Evaluation, which normally provides a 
 
 ## Practical 01 — Network configuration troubleshooting (30 November 2026)
 
-The contributor observed that Kali eth0 and Windows 11 both reported IPv4 address 10.0.2.15. Inspection of VirtualBox Adapter 1 settings confirmed both were configured for ordinary NAT, not NAT Network. This corrects the earlier reported shared-network configuration. Ordinary NAT provides separate per-guest network environments, so identical private addresses do not establish shared connectivity. A shared named NAT Network is intended to allow guest-to-guest communication without bridging guests directly onto the household LAN. Both guests are being shut down before reconfiguration. The change and connectivity test are pending; no successful discovery is claimed.
+The contributor observed that Kali eth0 and Windows 11 both reported IPv4 address 10.0.2.15. Inspection of VirtualBox Adapter 1 settings confirmed both were configured for ordinary NAT, not NAT Network. This corrects the earlier reported shared-network configuration. Ordinary NAT provides separate per-guest network environments, so identical private addresses do not establish shared connectivity. A shared named NAT Network is intended to allow guest-to-guest communication without bridging guests directly onto the household LAN. Both guests are being shut down before reconfiguration. The change and connectivity test were subsequently completed; see the verification record below. No successful discovery is claimed.
 
 The lecture introduces Netdiscover for basic device inventory and Nmap for more detailed network assessment. Netdiscover was mentioned in the lecture rather than the supplied PDF.
+
+## Practical 01 — Lab connectivity verification (30 November 2026)
+
+Both guests were moved from separate NAT environments to the same named VirtualBox NAT Network, with DHCP enabled. Kali and Windows subsequently reported distinct private IPv4 addresses in the same subnet. The physical laptop uses Wi-Fi and lacks an Ethernet port; VirtualBox supplies virtual Ethernet interfaces, so a physical wired connection is unnecessary for this lab. NAT Network is not a fully offline isolation boundary; keep testing limited to the authorised guests.
+
+| Connectivity check | Initial result | Final result |
+|---|---|---|
+| Windows to Kali | 4/4 replies | Previously verified |
+| Kali to Windows | 0/4 replies | 4/4 replies, 0% loss |
+
+The asymmetric result was consistent with inbound firewall filtering. The contributor subsequently reported enabling an echo-request rule and demonstrated successful reverse connectivity. The full rule name was not visible in the evidence summary, so the precise rule attribution remains qualified. Keep the firewall active and restore unnecessary print-spooler permissions if changed. This illustrates that lack of ping replies does not necessarily mean a device is offline.
+
+**Status:** Lab preparation and bidirectional connectivity complete. Netdiscover and Nmap practical execution remains pending. Original photographs remain private; no images are published in this update. Windows 11 Enterprise Evaluation has a stated 90-day evaluation period; remaining activation time is not independently verified.
