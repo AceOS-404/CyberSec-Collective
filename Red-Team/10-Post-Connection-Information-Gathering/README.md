@@ -83,3 +83,11 @@ Only publish original screenshots after removing names, credentials, device iden
 - Microsoft Windows 11 ISO: https://www.microsoft.com/software-download/windows11
 
 **Authorised, controlled labs only.** This repository documents training; it is not permission to access other systems.
+
+## Theory — Pre-connection versus post-connection
+
+Pre-connection wireless exercises may require monitor mode and packet injection; the contributor's earlier adapter testing found packet injection unsuccessful. Post-connection exercises assume existing authorised network access and can apply to wired Ethernet or Wi-Fi. Basic IP-based device discovery between virtual guests does not inherently require a specialist wireless adapter.
+
+Reconnaissance supports asset inventory. Packet sniffing refers to observing traffic; interception and manipulation in transit are confidentiality and integrity risks. Credentials, session tokens and one-time passwords may be exposed by insecure communications, but network membership alone does not grant access to them. TLS with certificate validation and network segmentation help mitigate these risks.
+
+The current exercise is limited to the contributor's virtual lab. Shared NAT Network configuration is reported, not independently verified. No interception, manipulation or discovery result is claimed yet.
