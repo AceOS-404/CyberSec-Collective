@@ -110,3 +110,8 @@ Source: Post Connection Attacks course PDF, pages 1, 10–14, 22–25 and 31–3
 | VPN | Encrypted network tunnelling; no specific product named | Course reference |
 
 Some course references are historical; current availability and compatibility have not been verified. HTTPS Everywhere has been retired; modern browser HTTPS-only features are relevant alternatives. VPNs do not prevent every MITM scenario. Tool usage and outcomes will be recorded only after authorised lab work is evidenced.
+
+
+## Windows version and course compatibility
+
+The laboratory uses Windows 11 Enterprise Evaluation, which normally provides a 90-day evaluation period. The actual activation and remaining evaluation time have not been verified. The contributor reports that the instructor demonstrates the exercises on Windows 10 in older course recordings. Differences in Windows versions, firewall defaults, network profiles and security features may require adjustments to the laboratory procedure. Any additional steps, their rationale and observed outcomes will be documented as encountered; no compatibility workaround is claimed yet.
