@@ -1,6 +1,6 @@
 # Network Hacking — Post-Connection Attacks: Information Gathering
 
-**Contributor:** AceOS | **Track:** Red Team | **Status:** Environment verification completed; Windows 11 Enterprise evaluation ISO download in progress. Guest installation and scanning not yet performed
+**Contributor:** AceOS | **Track:** Red Team | **Status:** Windows guest installed; device discovery pending
 
 ## Objective
 Prepare a disposable Windows virtual machine as an expressly authorised target for future Nmap/Zenmap network discovery from Kali Linux. No device scanning or attack is claimed here.
@@ -12,7 +12,7 @@ Prepare a disposable Windows virtual machine as an expressly authorised target f
 - **Evidence:** VM versions, virtual network settings, tested services and outcomes can be documented without disclosing real household device identifiers.
 - **Limits:** A VM is not identical to physical hardware: drivers, networking, hypervisor artefacts and security controls can affect observations. Never claim that a result automatically applies to a real computer.
 
-## Planned layout: Kali Linux running on the physical host
+## Original planned layout: Kali Linux running on the physical host
 
 ```text
 Kali Linux host (AceOS)
@@ -54,13 +54,23 @@ After Windows setup, take a snapshot called `Windows-Clean-Baseline`. Before any
 
 **Evidence handling:** The original screenshot was reviewed in the course conversation but was **not committed** to GitHub. Any later public screenshot must be reviewed and redacted first. The screenshot is evidence only of the steps visibly completed, not a successful VM installation.
 
+## Progress log — 2026-11-30
+
+### Practical 01 — Discovering Devices Connected to the Same Network
+
+Windows 11 Enterprise Evaluation is running in VirtualBox (guest name: win11). The contributor reports that the Kali and Windows guests share a NAT Network. This is distinct from the original host-only plan; physical Kali host connectivity is not established by that configuration alone. Verify the intended lab boundary before testing, as NAT Networks can permit outbound access.
+
+Device discovery is a reconnaissance activity used to identify active systems within an authorised network. Defensively, it supports asset inventory and identification of unexpected devices. Discovery results may be incomplete because of filtering or inactive devices.
+
+Snapshots are optional recovery precautions. Setup screenshots are retained as private reference only; public evidence will be limited to redacted screenshots demonstrating actual practical execution. Commands and results remain pending.
+
 ## Practical status
 - [x] VirtualBox version checked (7.2.20 Debian build, suffix not fully visible)
 - [x] Official Windows 11 Enterprise Evaluation ISO download started
 - [ ] Official Windows ISO download completed and integrity verified
-- [ ] Windows VM created and installed
+- [x] Windows VM created and installed
 - [ ] Host-only lab network configured
-- [ ] Windows baseline snapshot created
+- [ ] Optional Windows baseline snapshot created
 - [ ] Lab connectivity verified
 - [ ] Authorised information-gathering scan completed and documented
 
