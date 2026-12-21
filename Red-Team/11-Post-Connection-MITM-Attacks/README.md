@@ -1,6 +1,6 @@
 # Network Hacking — Post-Connection Attacks: Man-in-the-Middle (MITM)
 
-**Contributor:** AceOS | **Track:** Red Team | **Started:** 21 December 2026 | **Status:** In progress — theory only
+**Contributor:** AceOS | **Track:** Red Team | **Started:** 21 December 2026 | **Status:** In progress — theory and first practical
 
 ## Lesson 01 — What is ARP poisoning and a MITM attack?
 
@@ -54,15 +54,20 @@ Wireshark can display IPv4 addresses and ARP exchanges visible to its capture in
 ### Defensive relevance
 Monitor unexpected changes to gateway MAC mappings and duplicate-address anomalies. Where supported and appropriately configured, Dynamic ARP Inspection and segmentation help reduce local ARP spoofing risk. Use encrypted protocols and heed certificate warnings.
 
+## Practical work
+
+- [Practical 01 — ARP cache inspection and neighbor resolution](Practical-01-ARP-Cache/README.md): Windows guest was initially missing from Kali's ARP cache; after a successful connectivity check, the entry appeared.
+
 ## Progress
 - [x] Explained the general MITM concept in my own words.
 - [x] Distinguished observation from alteration and ARP poisoning from router monitoring.
 - [x] Reviewed ARP poisoning at a conceptual level.
 - [x] Explained normal ARP request/reply flow and Wireshark's visibility limits.
+- [x] Completed Practical 01 — normal ARP cache inspection and connectivity.
 - [ ] Complete remaining lectures.
 - [ ] Document authorised practicals if the remaining course includes them.
 - [ ] Review and publish redacted practical evidence when available.
 
-**Evidence:** Discussion-based learning notes; no MITM or ARP poisoning practical, interception result, tool execution or screenshots are claimed as completed. Kali host account recovery completed before the lesson and is documented separately in [Kali troubleshooting](../01-Kali-and-Network-Fundamentals/Kali-Account-Recovery.md).
+**Evidence:** Discussion-based theory and reported ARP cache/connectivity practical. No MITM or ARP poisoning attack, interception result or screenshots are claimed as completed. Kali host account recovery completed before the lesson and is documented separately in [Kali troubleshooting](../01-Kali-and-Network-Fundamentals/Kali-Account-Recovery.md).
 
 **Authorised, isolated training environments only.** See [publication safety](../../docs/PUBLICATION-SAFETY.md).
