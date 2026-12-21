@@ -9,6 +9,6 @@ Before the exercise, Windows displayed its normal gateway mapping. The subsequen
 Unexpected changes to gateway mappings warrant investigation. Compare against trusted network inventory, monitor ARP anomalies, and consider Dynamic ARP Inspection where supported. Properly validated TLS protects application contents even when local routing is compromised.
 
 ## Evidence
-Before and after photographs reviewed in the training conversation. Image publication pending; device identifiers omitted. No packet capture supplied. Lesson completion not yet confirmed.
+Before and after photographs reviewed in the training conversation. Image publication pending; device identifiers omitted. No packet capture supplied. Lesson 02 completion confirmed by contributor on 21 December 2026. The photographs show the baseline and changed Windows gateway mapping; they do not establish successful application traffic interception.
 
 **Authorised isolated lab only.**
