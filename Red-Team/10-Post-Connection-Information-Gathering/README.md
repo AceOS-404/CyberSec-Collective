@@ -160,4 +160,4 @@ The Windows-family OS guess reported 97% fingerprint similarity but carried an N
 
 **Evidence status:** 17 selected screenshots are preserved in the local Section 10 ZIP and are **not yet uploaded to this public repository**. Reports describe them without presenting them as published files. The current GitHub update contains the completed Markdown documentation.
 
-**Next:** Section 11 — Network Hacking — Post-Connection Attacks — Man-in-the-Middle (MITM) Attacks (not started in this record). Only owned, consented-to lab systems are in scope.
+**Next:** [Section 11 — Network Hacking — Post-Connection Attacks — Man-in-the-Middle (MITM) Attacks](../11-Post-Connection-MITM-Attacks/README.md) (started 21 December 2026; theory in progress). Only owned, consented-to lab systems are in scope.
