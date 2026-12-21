@@ -8,11 +8,14 @@ This folder contains the Red Team contributor's independently authored course no
 ## Practical work and theory
 
 - [Kali environment and network fundamentals](01-Kali-and-Network-Fundamentals/README.md)
+  - [Kali troubleshooting — local account recovery](01-Kali-and-Network-Fundamentals/Kali-Account-Recovery.md)
 - [Offline WPA training-capture verification](02-WPA-Offline-Verification/README.md)
 - [Simulated Wi-Fi network and troubleshooting](03-Simulated-WiFi/README.md)
 - [Wireless network security — theory](08-Wireless-Network-Security/README.md)
 - [Network Hacking — Post-Connection Attacks](09-Post-Connection-Attacks/README.md)
 - [Network Hacking — Information Gathering (Section 10: completed)](10-Post-Connection-Information-Gathering/README.md)
+
+- [Network Hacking — Man-in-the-Middle (Section 11: in progress)](11-Post-Connection-MITM-Attacks/README.md)
 
 ## How the Red Team labs are documented
 
