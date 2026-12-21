@@ -41,3 +41,6 @@ Create a repeatable training environment and confirm its essential security tool
 
 ## Evidence
 Add redacted installation and tool-verification screenshots to `screenshots/` once approved for public sharing.
+
+## Additional troubleshooting
+- [Local account recovery on an encrypted Kali installation — 21 December 2026](Kali-Account-Recovery.md)
