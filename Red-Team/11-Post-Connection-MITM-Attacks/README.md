@@ -1,6 +1,6 @@
 # Network Hacking — Post-Connection Attacks: Man-in-the-Middle (MITM)
 
-**Contributor:** AceOS | **Track:** Red Team | **Started:** 21 December 2026 | **Status:** In progress — theory and first practical
+**Contributor:** AceOS | **Track:** Red Team | **Started:** 21 December 2026 | **Status:** In progress — 1 of 16 lessons completed (6.25%)
 
 ## Lesson 01 — What is ARP poisoning and a MITM attack?
 
@@ -45,6 +45,9 @@ Illustrative course topology (not measured lab results):
 
 Wireshark can display IPv4 addresses and ARP exchanges visible to its capture interface. A passive capture does not necessarily enumerate every device. Network discovery and the resolution of one known IPv4 address are distinct tasks.
 
+### Why ARP poisoning is possible
+ARP does not authenticate advertised IPv4-to-MAC mappings. Some implementations may accept unsolicited replies; acceptance depends on host behavior and network protections. Corrupted neighbor mappings can place an intermediary in the traffic path in both directions. This is a conceptual explanation, not an observed attack result. Ordinary ARP requests and replies are not themselves evidence of malicious activity.
+
 ### Security implications
 - Confidentiality: an intermediary may observe exposed information.
 - Integrity: an intermediary may attempt to alter traffic.
@@ -58,7 +61,11 @@ Monitor unexpected changes to gateway MAC mappings and duplicate-address anomali
 
 - [Practical 01 — ARP cache inspection and neighbor resolution](Practical-01-ARP-Cache/README.md): Windows guest was initially missing from Kali's ARP cache; after a successful connectivity check, the entry appeared.
 
+## Lesson 02 — Intercepting network traffic
+**Status:** Next lesson; not yet completed. No interception results claimed.
+
 ## Progress
+- [x] Lesson 01 — What is ARP poisoning and a MITM attack?
 - [x] Explained the general MITM concept in my own words.
 - [x] Distinguished observation from alteration and ARP poisoning from router monitoring.
 - [x] Reviewed ARP poisoning at a conceptual level.
@@ -68,6 +75,6 @@ Monitor unexpected changes to gateway MAC mappings and duplicate-address anomali
 - [ ] Document authorised practicals if the remaining course includes them.
 - [ ] Review and publish redacted practical evidence when available.
 
-**Evidence:** Discussion-based theory and reported ARP cache/connectivity practical. No MITM or ARP poisoning attack, interception result or screenshots are claimed as completed. Kali host account recovery completed before the lesson and is documented separately in [Kali troubleshooting](../01-Kali-and-Network-Fundamentals/Kali-Account-Recovery.md).
+**Evidence:** Discussion-based theory and photograph-reviewed ARP cache/connectivity practical. The photograph has not been published. No MITM, ARP poisoning or interception experiment is claimed as completed. Kali host account recovery completed before the lesson and is documented separately in [Kali troubleshooting](../01-Kali-and-Network-Fundamentals/Kali-Account-Recovery.md).
 
 **Authorised, isolated training environments only.** See [publication safety](../../docs/PUBLICATION-SAFETY.md).
