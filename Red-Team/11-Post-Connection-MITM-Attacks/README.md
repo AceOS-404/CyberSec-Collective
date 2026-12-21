@@ -22,6 +22,29 @@ Client <--> Intermediary <--> Router / gateway <--> Internet resource
 ### ARP fundamentals
 Address Resolution Protocol (ARP) resolves IPv4 addresses to local link-layer (MAC) addresses. ARP poisoning involves false ARP information causing a device to associate an IPv4 address with an incorrect MAC address. For example, a corrupted gateway mapping can redirect local traffic toward another device. Redirection alone does not guarantee successful forwarding, access to encrypted content or modification of authenticated traffic; it may also disrupt connectivity.
 
+### ARP request and reply — lesson example
+
+The learner distinguished logical addressing from delivery on a local link:
+
+- IPv4 identifies the logical destination and supports routing across networks.
+- MAC addresses identify interfaces for frame delivery on the current Ethernet or Wi-Fi link.
+- For a destination outside the local subnet, a host normally resolves the next-hop gateway's IPv4 address, not the remote server's MAC address.
+
+Illustrative course topology (not measured lab results):
+
+| Device | Example IPv4 address |
+|---|---|
+| Gateway | 10.0.2.1 |
+| Device B | 10.0.2.5 |
+| Device C | 10.0.2.6 |
+| Device D | 10.0.2.7 |
+
+1. The requesting host already knows the target IPv4 address (10.0.2.6).
+2. If the corresponding mapping is not cached, it normally broadcasts an ARP request asking which interface owns that IPv4 address.
+3. Device C normally replies with its MAC address, allowing the requester to address local frames correctly.
+
+Wireshark can display IPv4 addresses and ARP exchanges visible to its capture interface. A passive capture does not necessarily enumerate every device. Network discovery and the resolution of one known IPv4 address are distinct tasks.
+
 ### Security implications
 - Confidentiality: an intermediary may observe exposed information.
 - Integrity: an intermediary may attempt to alter traffic.
@@ -35,8 +58,9 @@ Monitor unexpected changes to gateway MAC mappings and duplicate-address anomali
 - [x] Explained the general MITM concept in my own words.
 - [x] Distinguished observation from alteration and ARP poisoning from router monitoring.
 - [x] Reviewed ARP poisoning at a conceptual level.
+- [x] Explained normal ARP request/reply flow and Wireshark's visibility limits.
 - [ ] Complete remaining lectures.
-- [ ] Perform authorised practicals in the isolated lab.
+- [ ] Document authorised practicals if the remaining course includes them.
 - [ ] Review and publish redacted practical evidence when available.
 
 **Evidence:** Discussion-based learning notes; no MITM or ARP poisoning practical, interception result, tool execution or screenshots are claimed as completed. Kali host account recovery completed before the lesson and is documented separately in [Kali troubleshooting](../01-Kali-and-Network-Fundamentals/Kali-Account-Recovery.md).
