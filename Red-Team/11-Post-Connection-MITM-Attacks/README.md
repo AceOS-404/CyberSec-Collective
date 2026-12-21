@@ -1,6 +1,6 @@
 # Network Hacking — Post-Connection Attacks: Man-in-the-Middle (MITM)
 
-**Contributor:** AceOS | **Track:** Red Team | **Started:** 21 December 2026 | **Status:** In progress — 1 of 16 lessons completed (6.25%)
+**Contributor:** AceOS | **Track:** Red Team | **Started:** 21 December 2026 | **Status:** In progress — 2 of 16 lessons completed (12.5%)
 
 ## Lesson 01 — What is ARP poisoning and a MITM attack?
 
@@ -62,7 +62,11 @@ Monitor unexpected changes to gateway MAC mappings and duplicate-address anomali
 - [Practical 01 — ARP cache inspection and neighbor resolution](Practical-01-ARP-Cache/README.md): Windows guest was initially missing from Kali's ARP cache; after a successful connectivity check, the entry appeared.
 
 ## Lesson 02 — Intercepting network traffic
-**Status:** Next lesson; not yet completed. No interception results claimed.
+**Status:** Completed — 21 December 2026.
+
+The lesson introduced ARP spoofing as a traffic redirection technique and Wireshark as a separate packet capture and analysis tool. The learner compared the Windows ARP cache before and after a controlled exercise in their VirtualBox lab. The changed gateway mapping supports ARP poisoning; successful application traffic interception and credential exposure were not verified. Encryption remains a separate protection.
+
+- [Practical 02 — ARP cache integrity observations](Practical-02-ARP-Integrity/README.md)
 
 ## Progress
 - [x] Lesson 01 — What is ARP poisoning and a MITM attack?
@@ -71,10 +75,11 @@ Monitor unexpected changes to gateway MAC mappings and duplicate-address anomali
 - [x] Reviewed ARP poisoning at a conceptual level.
 - [x] Explained normal ARP request/reply flow and Wireshark's visibility limits.
 - [x] Completed Practical 01 — normal ARP cache inspection and connectivity.
-- [ ] Complete remaining lectures.
+- [x] Lesson 02 — Intercepting network traffic.
+- [ ] Complete remaining 14 lectures.
 - [ ] Document authorised practicals if the remaining course includes them.
 - [ ] Review and publish redacted practical evidence when available.
 
-**Evidence:** Discussion-based theory and photograph-reviewed ARP cache/connectivity practical. The photograph has not been published. No MITM, ARP poisoning or interception experiment is claimed as completed. Kali host account recovery completed before the lesson and is documented separately in [Kali troubleshooting](../01-Kali-and-Network-Fundamentals/Kali-Account-Recovery.md).
+**Evidence:** Discussion-based theory and photograph-reviewed ARP cache/connectivity practical. The photograph has not been published. ARP cache poisoning was observed in Practical 02; successful traffic interception was not verified. Kali host account recovery completed before the lesson and is documented separately in [Kali troubleshooting](../01-Kali-and-Network-Fundamentals/Kali-Account-Recovery.md).
 
 **Authorised, isolated training environments only.** See [publication safety](../../docs/PUBLICATION-SAFETY.md).
